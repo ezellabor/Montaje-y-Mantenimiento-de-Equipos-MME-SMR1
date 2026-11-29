@@ -152,7 +152,7 @@ Al elegir una dedicada hay que revisar que la fuente tenga la potencia y los con
 - **VRAM (Video RAM):** memoria propia de la tarjeta gráfica.
 - **VRM (Voltage Regulator Module):** reguladores que dan la tensión estable a la GPU.
 
-## 11. Preguntas de repaso
+## 11. Revisión de conceptos
 
 1. ¿Qué memoria usa una gráfica integrada?
 2. ¿Qué ranura es la estándar actual para una gráfica dedicada de sobremesa?
@@ -164,5 +164,6 @@ Al elegir una dedicada hay que revisar que la fuente tenga la potencia y los con
 8. Sobre HDMI y DisplayPort, ¿qué tienen en común y en qué se diferencian?
 9. ¿Qué ancho de banda tiene una gráfica con bus de 128 bits y memoria a 18 Gbps?
 10. ¿Qué ancho de banda aproximado ofrece PCIe 4.0 x16 por sentido?
-
+<!--
 **Soluciones:** 1) La RAM del sistema. 2) PCI Express x16. 3) La GPU usa la RAM del sistema por PCIe y el rendimiento cae. 4) Duplica el ancho de banda de la RAM. 5) 150 W. 6) La CPU no prepara los datos a tiempo y la GPU espera. 7) Video RAM: la memoria propia de la tarjeta gráfica. 8) Los dos llevan imagen y sonido digitales por un solo cable; HDMI es lo habitual en televisores y DisplayPort en monitores de PC, y este último permite encadenar monitores (MST). 9) (128 ÷ 8) × 18 = 288 GB/s. 10) ≈ 32 GB/s.
+-->
