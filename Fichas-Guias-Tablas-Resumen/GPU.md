@@ -1,6 +1,6 @@
-# GPU: del chip a la ranura
+# GPU: Graphics Processing Unit
 
-Profesor: Ezequiel Llarena Borges · Módulo MME · 1º SMR
+```Profesor: Ezequiel Llarena Borges · Módulo MME · 1º SMR```  
 
 ## 1. Qué es una GPU y para qué sirve
 
